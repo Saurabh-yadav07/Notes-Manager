@@ -1,0 +1,53 @@
+/* GLOBAL PAGE STYLING */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #93b9f2;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.stats{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.all-below{
+  display: flex;
+  flex-direction: column;
+}
+/* WRAPPER */
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e0338;
+}
+
+.stats-box {
+  background: rgb(240, 199, 199);
+  padding: 12px 18px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.stats-box h3 {
+  margin: 6px 0;
+  font-weight: 500;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
